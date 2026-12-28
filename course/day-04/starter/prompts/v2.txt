@@ -1,0 +1,2 @@
+TODO: v1 plus the category definitions from data/policies/complaint-escalation.md,
+plus an instruction to reply with exactly one word.

@@ -1,0 +1,3 @@
+# Profiles hold real keys. Only the examples are committed.
+profiles/*.env
+!profiles/*.env.example

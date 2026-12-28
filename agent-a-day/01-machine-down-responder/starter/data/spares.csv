@@ -1,0 +1,6 @@
+part_no,description,stock_qty,bin_location
+SP-CHF-10,Spindle chiller filter,1,B-12
+SP-EM6-TIALN,6 mm TiAlN end mill,12,T-03
+SP-LENS-F160,F160 laser focus lens,0,L-01
+SP-FEF-01,Fume extractor pre-filter,3,L-04
+SP-RING-LED,Vision LED ring light,2,V-02

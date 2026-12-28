@@ -1,0 +1,10 @@
+name,role,covers,on_call
+R. Patel,Maintenance technician,mill,yes
+J. Moore,Maintenance technician,mill,no
+A. Chen,Maintenance technician,laser,yes
+S. Okafor,Maintenance technician,vision,yes
+L. Garcia,Quality engineer,quality,yes
+K. Brown,Cell lead,Knee femoral cell,yes
+M. Singh,Cell lead,Tibial tray cell,yes
+D. Rossi,Cell lead,Marking cell,yes
+P. Nair,Cell lead,Final inspection,yes

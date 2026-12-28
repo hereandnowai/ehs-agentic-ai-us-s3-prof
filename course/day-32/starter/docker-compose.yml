@@ -1,0 +1,47 @@
+# The Helix Medical Systems stack: API + Postgres + Redis + Chroma.
+#   docker compose -f day-32/starter/docker-compose.yml up -d --build
+# Using Ollama on your laptop? Add the override file:
+#   docker compose -f day-32/starter/docker-compose.yml -f day-32/starter/docker-compose.ollama.yml up -d --build
+name: helix-medical
+
+services:
+  api:
+    build:
+      context: ../..
+      dockerfile: day-32/starter/Dockerfile
+    image: helix/vita:1.0
+    ports:
+      - "8032:8000"
+    env_file: ../../.env
+    environment:
+      DATABASE_URL: postgresql://helix:helix@postgres:5432/helix
+      REDIS_URL: redis://redis:6379/0
+      CHROMA_HOST: chroma
+      CHROMA_PORT: "8000"
+      RATE_LIMIT_PER_MINUTE: "10"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      # TODO Mission 2: the API also needs redis (healthy) and chroma (started)
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:18.6
+    environment:
+      POSTGRES_USER: helix
+      POSTGRES_PASSWORD: helix
+      POSTGRES_DB: helix
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U helix -d helix"]
+      interval: 5s
+      retries: 10
+
+  # TODO Mission 2: add two services
+  #   redis:  image redis:8.10.3-alpine, with a healthcheck that runs ["CMD", "redis-cli", "ping"]
+  #   chroma: image chromadb/chroma:1.5.9, with the named volume chromadata mounted at /data
+
+volumes:
+  pgdata:
+  chromadata:

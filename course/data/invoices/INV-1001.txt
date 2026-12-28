@@ -1,0 +1,14 @@
+APEX SENSOR COMPONENTS PVT LTD
+Plot 14, Electronics City Phase 2, Bengaluru
+
+INVOICE INV-1001
+Date: 2026-10-03
+Bill to: Helix Medical Systems, Bengaluru Plant and Service Center
+
+Item                              Qty    Unit price    Amount
+SpO2 sensor module (reusable)      40       18.00       720.00
+ECG lead set, 5-lead               12       22.50       270.00
+Freight and insurance               1       60.00        60.00
+
+TOTAL DUE: USD 1,050.00
+Payment terms: 30 days

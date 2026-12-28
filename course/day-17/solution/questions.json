@@ -1,0 +1,9 @@
+[
+  {"q": "How many hours can a corrective repair take before the customer gets a service credit?", "expected": ["search_policies"]},
+  {"q": "Will Helix repair an infusion pump that a third-party shop has modified?", "expected": ["search_policies"]},
+  {"q": "Which product has the highest service fee, and what is its list price?", "expected": ["query_database"]},
+  {"q": "How many work orders have the status credited?", "expected": ["query_database"]},
+  {"q": "What is the latest FDA news about infusion pump recalls?", "expected": ["web_search"]},
+  {"q": "What is the weather forecast for Dallas, Texas this week?", "expected": ["web_search"]},
+  {"q": "Customer 7 wants a cash refund instead of service credits. Are they allowed one under their contract tier, and how many of their work orders were late or credited?", "expected": ["query_database", "search_policies"], "boss": true}
+]

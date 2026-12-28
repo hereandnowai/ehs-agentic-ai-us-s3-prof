@@ -1,0 +1,10 @@
+machine_type,code,message,severity,quality_risk,likely_causes,fix_steps,spare_part_no
+5-axis mill,AL-2104,Spindle over-temperature,major,no,"Clogged chiller filter; low coolant; spindle bearing wear","1. Stop spindle and let it cool 15 min. 2. Replace chiller filter. 3. Restart at 50% speed and watch temperature.",SP-CHF-10
+5-axis mill,AL-3310,B-axis position deviation,safety,yes,"Collision; loose clamping; encoder cable fault","1. Do not reset. 2. Inspect fixture and part for collision marks. 3. Check B-axis encoder cable. 4. Run axis check program.",
+5-axis mill,AL-1150,Coolant level low,minor,no,"Normal consumption; small leak","1. Top up coolant to the MAX line. 2. Check under the machine for leaks.",
+4-axis mill,AL-1150,Coolant level low,minor,no,"Normal consumption; small leak","1. Top up coolant to the MAX line. 2. Check under the machine for leaks.",
+4-axis mill,AL-4402,Tool breakage detected,major,yes,"Worn end mill; wrong feed; chip packing","1. Remove broken tool. 2. Inspect last part for tool marks. 3. Load new tool and re-measure length.",SP-EM6-TIALN
+laser marker,AL-5120,Laser power low,major,yes,"Dirty focus lens; ageing laser source; fume extractor blocked","1. Clean focus lens with approved wipes. 2. Check fume extractor. 3. Run power-check mark on a test coupon.",SP-LENS-F160
+laser marker,AL-5301,Fume extractor filter blocked,minor,no,"Filter at end of life","1. Replace extractor pre-filter. 2. Confirm airflow indicator is green.",SP-FEF-01
+vision system,AL-6230,Camera lost focus,major,yes,"Camera bumped; lens loose; part height changed","1. Re-run focus calibration with the golden sample. 2. Verify with 5 known-good and 5 known-bad parts.",
+vision system,AL-6410,Lighting intensity drift,minor,yes,"Ageing LED ring light; dirty diffuser","1. Clean diffuser. 2. Re-run lighting calibration.",SP-RING-LED

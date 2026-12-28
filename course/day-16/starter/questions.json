@@ -1,0 +1,17 @@
+[
+  {"question": "Is the 24-hour guarantee valid for hospitals on offshore islands?", "expected_file": "service-sla-policy.md"},
+  {"question": "The same fault came back 5 days after the repair. What can we do?", "expected_file": "service-sla-policy.md"},
+  {"question": "Who has to arrange the ferry or flight for an offshore island job?", "expected_file": "service-regions.md"},
+  {"question": "Does the guarantee still apply during a Chennai cyclone warning?", "expected_file": "service-regions.md"},
+  {"question": "Which devices may only be serviced in a shielded bay?", "expected_file": "equipment-hazards-ppe.md"},
+  {"question": "Can support offer compensation straight away after a radiation exposure?", "expected_file": "equipment-hazards-ppe.md"},
+  {"question": "Who gets priority dispatch and free surcharges?", "expected_file": "service-contract-tiers.md"},
+  {"question": "How long is a renewal code from a commercial email valid?", "expected_file": "service-contract-tiers.md"},
+  {"question": "Can I copy the patient logs from a returned infusion pump to my laptop?", "expected_file": "data-privacy.md"},
+  {"question": "How quickly must a suspected data leak be reported?", "expected_file": "data-privacy.md"},
+  {"question": "Can I claim a speeding fine I got driving to a hospital?", "expected_file": "expense-policy.md"},
+  {"question": "How much can I spend on a meal during a 12-hour shift?", "expected_file": "expense-policy.md"},
+  {"question": "Are engineers allowed to talk to journalists?", "expected_file": "field-service-safety.md"},
+  {"question": "When does an engineer have to take a break?", "expected_file": "field-service-safety.md"},
+  {"question": "Which team handles service portal login problems, and how fast do they reply?", "expected_file": "complaint-escalation.md"}
+]

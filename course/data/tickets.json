@@ -1,0 +1,22 @@
+[
+  {"id": "T-001", "customer": "Asha Menon", "text": "We were charged $250 twice for one preventive maintenance visit on our PulseView monitors. Please reverse the duplicate charge.", "expected": "billing"},
+  {"id": "T-002", "customer": "Daniel Patel", "text": "The InfuSafe IP-5 pump shows an occlusion alarm every 10 minutes even though the line is clear. We replaced the tubing set twice.", "expected": "technical"},
+  {"id": "T-003", "customer": "Meera Reddy", "text": "I changed my email and now I cannot log in to the service portal. The password reset link never arrives.", "expected": "account"},
+  {"id": "T-004", "customer": "Carlos Johnson", "text": "The AeroVent V8 stopped ventilating during a patient case without any alarm. The patient had to be bagged manually. I need someone senior on the phone NOW.", "expected": "escalate"},
+  {"id": "T-005", "customer": "Priya Iyer", "text": "Our service credit for the 31-hour MRI downtime still has not shown up after two weeks.", "expected": "billing"},
+  {"id": "T-006", "customer": "Arjun Nguyen", "text": "The SteriMax 500 autoclave fails the Bowie-Dick test with error E-14 after every warm-up cycle.", "expected": "technical"},
+  {"id": "T-007", "customer": "Grace Kumar", "text": "Please merge our two portal accounts, one from the Pune depot and one from the Dallas service center.", "expected": "account"},
+  {"id": "T-008", "customer": "Rahul Garcia", "text": "Contract renewal code GOLD24 says invalid, but it is in your email from yesterday.", "expected": "billing"},
+  {"id": "T-009", "customer": "Emily Okafor", "text": "A nurse got an electric shock from the ShockGuard AED-2 case while moving it. She is being treated in the ED. Our legal team will contact you.", "expected": "escalate"},
+  {"id": "T-010", "customer": "Vikram Shah", "text": "The PulseView 300 monitors at the Houston site drop off the central station network every few hours.", "expected": "technical"},
+  {"id": "T-011", "customer": "Sofia Sharma", "text": "How do I change the phone number for our biomedical department contact in the portal?", "expected": "account"},
+  {"id": "T-012", "customer": "Michael Brown", "text": "We were billed the Chennai coastal travel surcharge, but our hospital is in Bengaluru.", "expected": "billing"},
+  {"id": "T-013", "customer": "Kavya Nair", "text": "The calibration certificate download button does nothing in the portal on Firefox.", "expected": "technical"},
+  {"id": "T-014", "customer": "James Williams", "text": "Please delete all personal data you hold for our former biomed technician under your privacy policy.", "expected": "account"},
+  {"id": "T-015", "customer": "Nisha Das", "text": "A reporter from Health Tech Weekly is asking me about the ventilator recall rumours. Who should I talk to?", "expected": "escalate"},
+  {"id": "T-016", "customer": "Robert Menon", "text": "Why does our Platinum contract invoice show Basic tier labour rates?", "expected": "billing"},
+  {"id": "T-017", "customer": "Anita Reddy", "text": "The service portal app logs me out every 5 minutes on Android.", "expected": "technical"},
+  {"id": "T-018", "customer": "Suresh Iyer", "text": "I want to transfer our unused service credits to our sister hospital's account.", "expected": "account"},
+  {"id": "T-019", "customer": "Laura Johnson", "text": "Third time this month the field engineer did not turn up for the dialysis machine repair, and support hung up on me. We are cancelling the contract and reporting you to the regulator.", "expected": "escalate"},
+  {"id": "T-020", "customer": "Imran Kumar", "text": "Can I get an invoice with our hospital GST number for last month's calibration visits?", "expected": "billing"}
+]

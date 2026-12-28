@@ -1,0 +1,15 @@
+# NeMo Guardrails config for Vita. $LLM_MODEL, $LLM_BASE_URL and $LLM_API_KEY are
+# filled in from .env by guarded_vita.py, so the rail uses the same endpoint as Vita.
+models:
+  - type: main
+    engine: openai
+    model: $LLM_MODEL
+    parameters:
+      base_url: $LLM_BASE_URL
+      api_key: $LLM_API_KEY
+      temperature: 0
+
+rails:
+  input:
+    flows:
+      - self check input

@@ -1,0 +1,6 @@
+machine_id,name,machine_type,skill,cell
+M5X-01,5-axis mill 1,5-axis mill,mill,Knee femoral cell
+M5X-02,5-axis mill 2,5-axis mill,mill,Knee femoral cell
+M4X-01,4-axis mill 1,4-axis mill,mill,Tibial tray cell
+LM-01,Laser marker 1,laser marker,laser,Marking cell
+VS-01,Vision station 1,vision system,vision,Final inspection

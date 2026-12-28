@@ -1,0 +1,2 @@
+time,to,message
+2026-11-17 18:06,R. Patel,"Machine M5X-01 (Knee femoral cell) is on HOLD due to repeated spindle over-temperature alarm AL-2104 (occurred 2 times in last 90 days). Work Order WO-1001 created (HIGH priority). Spare part SP-CHF-10 reserved from bin B-12. Fix steps: 1. Stop spindle and let it cool 15 min. 2. Replace chiller filter. 3. Restart at 50% speed and watch temperature. Previous fixes: 2026-10-02 replaced chiller filter, 2026-11-09 topped up coolant and reset."

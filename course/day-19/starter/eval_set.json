@@ -1,0 +1,26 @@
+[
+  {
+    "question": "How long can a corrective repair take before the customer gets a service credit?",
+    "reference": "If a corrective repair takes longer than 24 hours, the customer receives a full credit of the work order total as Helix Service Credits."
+  },
+  {
+    "question": "Who can choose a refund to their original payment method instead of Helix Service Credits?",
+    "reference": "Only Platinum contract customers can choose a refund to their original payment method instead of Helix Service Credits."
+  },
+  {
+    "question": "What is the travel surcharge for the Chennai coast?",
+    "reference": "The Chennai coast travel surcharge is USD 90."
+  },
+  {
+    "question": "Can contract points be transferred to a sister hospital's account?",
+    "reference": "No. Points cannot be transferred between accounts, including sister hospitals in the same group."
+  },
+  {
+    "question": "How quickly must support escalate a report of an electric shock from a device?",
+    "reference": "An electric shock is a priority-one incident and must be escalated to the Quality and Safety team within 15 minutes."
+  },
+  {
+    "question": "What approval does a USD 1,500 expense need?",
+    "reference": "Expenses over USD 1,000 need both Manager and Finance approval."
+  }
+]

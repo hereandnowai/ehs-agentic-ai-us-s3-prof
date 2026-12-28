@@ -1,0 +1,10 @@
+LONESTAR MEDICAL PLASTICS INC.
+Invoice: INV-1003
+Date of issue: October 15, 2026
+Customer: Helix Medical Systems — Dallas Service Center
+
+Infusion tubing test sets x 500 at 0.80 = 400.00
+Ventilator patient circuit kits x 20 at 35.00 = 700.00
+Sterile cable covers (box of 1000) x 3 at 25.00 = 75.00
+
+TOTAL: USD 1,275.00

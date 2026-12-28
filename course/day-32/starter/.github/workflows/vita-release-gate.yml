@@ -1,0 +1,37 @@
+# Vita release pipeline. Copy to .github/workflows/ at the root of your course repository:
+#   mkdir -p .github/workflows && cp day-32/starter/.github/workflows/vita-release-gate.yml .github/workflows/
+# Repository secrets needed: LLM_BASE_URL, LLM_API_KEY, LLM_MODEL (a hosted, OpenAI-compatible model).
+# Optional secret: HELIX_ALERT_WEBHOOK (Slack or Teams incoming webhook).
+name: Vita release gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  fast-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+        with:
+          version: "0.13.6"
+      - run: uv sync --frozen
+      - run: uv run data/make_db.py
+      - run: uv run pytest day-32/starter/test_fast.py
+
+  # TODO Mission 4: add an eval-gate job that
+  #   - needs fast-tests
+  #   - reads LLM_BASE_URL, LLM_API_KEY, LLM_MODEL and HELIX_ALERT_WEBHOOK from secrets
+  #   - runs: uv sync --frozen, uv run data/make_db.py, uv run day-32/starter/release_gate.py
+  #   - uploads day-32/starter/gate_report.md with actions/upload-artifact@v7, even when the gate fails
+
+  build-image:
+    needs: fast-tests  # TODO Mission 4: change to eval-gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build the Vita image
+        run: docker build -f day-32/starter/Dockerfile -t helix/vita:${{ github.sha }} .

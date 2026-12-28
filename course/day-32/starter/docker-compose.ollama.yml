@@ -1,0 +1,9 @@
+# Override for laptops that run Ollama on the host: the API container reaches it
+# through host.docker.internal instead of localhost.
+services:
+  api:
+    environment:
+      LLM_BASE_URL: http://host.docker.internal:11434/v1
+      EMBED_BASE_URL: http://host.docker.internal:11434/v1
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

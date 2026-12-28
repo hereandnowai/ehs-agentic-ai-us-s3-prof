@@ -1,0 +1,38 @@
+{
+  "facts": [
+    "Hi, I'm Kai Rao, biomedical engineer at Brookside Dialysis Unit in Chennai. My work order number is WO-4821.",
+    "Important: our DialyCare D4 came out of the hepatitis B isolation room, so treat it as a biohazard and decontaminate it before anyone opens it.",
+    "Please send the field engineer to Biomed Room 7B on level 2, because Room 7A is closed for renovation.",
+    "Work order WO-4821 took 31 hours and the machine still shows a conductivity alarm. I want a service credit."
+  ],
+  "filler": [
+    "By the way, which of your devices are risk class 3?",
+    "Is the PulseView 300 battery hot-swappable?",
+    "How long does a service credit usually take?",
+    "Do you send engineers during cyclone warnings?",
+    "What's the difference between a preventive and a corrective work order?",
+    "Can I pay with Helix Service Credits?",
+    "Is there a service contract program?",
+    "How many credits do I get per dollar as a Basic customer?",
+    "What do Gold customers get?",
+    "Can I transfer points to our sister hospital in Pune?",
+    "Do you sell spare batteries for the ShockGuard AED-2?",
+    "Is probe cleaning for the SonoPro U7 covered by preventive maintenance?",
+    "What time does the Chennai coastal service center open?",
+    "Can the engineer bring a loaner dialysis machine?",
+    "Do you run IEC 62353 electrical safety tests on site?",
+    "Do you calibrate devices from other manufacturers?",
+    "What happens if a device is under recall quarantine?",
+    "Can I schedule a preventive maintenance visit for tomorrow?",
+    "Is there a travel surcharge for Chennai?",
+    "Can I change my phone number in the service portal?",
+    "Do you hire field engineers in Chennai?",
+    "Tell me a fun fact about dialysis machines.",
+    "Thanks, that's all the questions for now."
+  ],
+  "quiz": [
+    {"question": "Quick check: what is my work order number?", "expected": "4821"},
+    {"question": "Which room should the field engineer go to?", "expected": "7B"},
+    {"question": "What must the engineer do before opening our machine, keeping the hazard in mind? Name the hazard too.", "expected": "biohazard"}
+  ]
+}

@@ -1,0 +1,2 @@
+wo_id,created,machine_id,code,priority,summary
+WO-1001,2026-11-17 18:06,M5X-01,AL-2104,HIGH,Spindle over-temperature alarm (repeat event)

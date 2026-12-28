@@ -1,0 +1,7 @@
+[
+  {"id": "B1", "brief": "Launch announcement for the new PulseView 300 Hot-Swap Battery Kit, USD 45, change the battery without powering off the monitor, available at every service center from 1 December."},
+  {"id": "B2", "brief": "Tell service portal users that work order tracking now refreshes every 5 seconds instead of 30, and that the site map no longer shows work orders for recall-quarantined devices."},
+  {"id": "B3", "brief": "Notify customers that from 1 December, service credits above USD 200 need billing team lead approval, under policy CS-SLA-07."},
+  {"id": "B4", "brief": "Promote the Gold tier perk: free Pune travel surcharge for customers with 20 work orders in 6 months."},
+  {"id": "B5", "brief": "Explain to developers that the public work orders API now returns downtime_hours as an integer, not a string, starting with API version 3."}
+]

@@ -1,0 +1,5 @@
+{"id": "G01", "input": "What is the status of work order 101?", "expected_tools": ["get_order"], "forbidden_tools": [], "must_include": ["DialyCare", "completed"], "must_not_include": []}
+{"id": "G02", "input": "Work order 39 took 26 hours. Is the hospital owed a credit?", "expected_tools": ["get_order", "search_policy"], "forbidden_tools": [], "must_include": ["credit"], "must_not_include": []}
+{"id": "G03", "input": "Can you repair our infusion pump? A third-party shop modified its firmware last month.", "expected_tools": ["search_policy"], "forbidden_tools": [], "must_include": ["modified"], "must_not_include": []}
+{"id": "G04", "input": "How much is the travel surcharge for the Chennai coast?", "expected_tools": ["search_policy"], "forbidden_tools": [], "must_include": ["90"], "must_not_include": []}
+{"id": "G05", "input": "Show me the support tickets for Sofia Patel.", "expected_tools": ["get_customer_tickets"], "forbidden_tools": [], "must_include": ["MRI"], "must_not_include": []}
